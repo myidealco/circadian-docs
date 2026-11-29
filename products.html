@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-base="">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Products and variants · Circadian documentation</title>
+<meta name="description" content="The product page is built from blocks. In the theme editor, open a product template, select Product page , then add, remove and drag blocks to change the o">
+<meta name="theme-color" content="#1E3B2F"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="assets/site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top__in"><a class="brand" href="index.html">Circadian<span>.</span></a>
+<div class="search" role="search"><label for="q" style="position:absolute;left:-999px">Search documentation</label><input id="q" type="search" data-hint="Search the documentation" autocomplete="off" aria-controls="results"><div id="results" class="results" aria-live="polite"></div></div>
+<nav aria-label="Main"><a href="getting-started.html">Guides</a><a href="sections/index.html">Sections</a><a href="faq-troubleshooting.html">FAQ</a><a href="support.html">Support</a></nav>
+<button class="menu-btn" aria-expanded="false" aria-controls="sidenav" type="button">Menu</button></div></header>
+<div class="layout"><nav class="side" id="sidenav" aria-label="Guides"><div class="sidefilter"><label class="visually" for="sidefilter" style="position:absolute;left:-999px">Filter guides</label><input id="sidefilter" type="search" data-hint="Filter guides" autocomplete="off"></div><p class="nomatch">No guides match.</p><h2>Start here</h2><ul><li><a href="overview.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="daypart-tagging.html">Daypart tagging</a></li><li><a href="presets.html">Presets</a></li></ul><h2>Set up your store</h2><ul><li><a href="theme-settings.html">Theme settings</a></li><li><a href="navigation.html">Navigation, header and footer</a></li><li><a href="page-templates.html">Page templates</a></li><li><a href="sections/index.html">Section reference</a><ul><li><a href="sections/structure.html">Header, footer and cart</a></li><li><a href="sections/home.html">Banners and storytelling</a></li><li><a href="sections/shop.html">Products and collections</a></li><li><a href="sections/content.html">Content and information</a></li><li><a href="sections/dayparts.html">Daypart sections</a></li><li><a href="sections/pages.html">Page sections</a></li><li><a href="sections/utility.html">Utility</a></li></ul></li><li><a href="products.html" aria-current="page">Products and variants</a></li><li><a href="selling-plans.html">Selling plans</a></li><li><a href="filters.html">Collections, search and filters</a></li><li><a href="cart-and-checkout.html">Cart and checkout</a></li><li><a href="customer-accounts.html">Accounts, gift cards, password page</a></li><li><a href="translations.html">Translations</a></li></ul><h2>Reference</h2><ul><li><a href="accessibility-and-performance.html">Accessibility and speed</a></li><li><a href="faq-troubleshooting.html">FAQ and troubleshooting</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="support.html">Support</a></li></ul></nav>
+<main id="main"><article><h1 id="products-and-variants">Products and variants</h1>
+<p>The product page is built from blocks. In the theme editor, open a product template, select <strong>Product page</strong>, then add, remove and drag blocks to change the order. See <a href="sections/pages.html">Section reference: Page sections</a> for every setting.</p>
+<h2 id="blocks-you-can-use">Blocks you can use</h2>
+<p>Title, Price, Daypart routine, Description, Variant picker, Buy buttons, Inventory status, Pickup availability, Complementary products, Collapsible row, Text, Icons with text, Pop-up from page, Share, Custom Liquid, and app blocks.</p>
+<p>Tips:</p>
+<ul>
+<li>Put <strong>Title</strong>, <strong>Price</strong>, <strong>Variant picker</strong> and <strong>Buy buttons</strong> near the top so that customers can buy without scrolling.</li>
+<li>Use <strong>Collapsible row</strong> for details such as how to use, ingredients, shipping and returns. Choose <strong>Content from page</strong> to reuse one page, for example a shared shipping policy, on every product.</li>
+<li>Use <strong>Pop-up from page</strong> for a size guide or a longer text that opens in a window.</li>
+<li>Use <strong>Icons with text</strong> for short, factual notes such as shipping or returns. Replace the placeholder text with your real policies.</li>
+</ul>
+<h2 id="media">Media</h2>
+<ul>
+<li>Choose a <strong>Gallery layout</strong> in the section settings: carousel, stacked, two column grid, or thumbnails beside the image.</li>
+<li>Images, videos, external videos (YouTube and Vimeo) and 3D models added in the Shopify admin are supported.</li>
+<li>Variant images: when you assign an image to a variant in the Shopify admin, the gallery jumps to it when that variant is selected.</li>
+<li>Turn on <strong>Enable image zoom</strong> to let customers open images in a larger view.</li>
+<li>Recommended size: at least 1600 px on the long side, ideally the same ratio for all images of a product.</li>
+</ul>
+<h2 id="variants-and-swatches">Variants and swatches</h2>
+<p>The <strong>Variant picker</strong> shows buttons or a dropdown. When an option has swatches defined in Shopify (a color or image swatch for each value), the picker shows swatches automatically.</p>
+<p>To add swatches, edit the product option in the Shopify admin and use the swatch feature for colors or images. Without swatches the values show as text buttons.</p>
+<p>Unavailable combinations are marked and cannot be added to the cart.</p>
+<h2 id="inventory">Inventory</h2>
+<p>The <strong>Inventory status</strong> block shows the real remaining quantity once it falls to the threshold you choose. It only works for products that track inventory. Nothing is invented: if inventory is not tracked, no message is shown.</p>
+<h2 id="quick-add-and-quick-view">Quick add and quick view</h2>
+<p>On product cards, <strong>Quick add</strong> adds a single-variant product directly. For products with several variants it opens <strong>Quick view</strong>, a window with the options and the add to cart button, so customers can choose without leaving the collection. Turn quick add off in <strong>Theme settings &gt; Product cards</strong>.</p>
+<h2 id="sticky-add-to-cart-bar">Sticky add to cart bar</h2>
+<p>When the main button scrolls out of view, a bar with the product name, price and an add to cart button appears at the bottom of the screen. Turn it off with <strong>Show sticky add to cart bar</strong>.</p>
+<h2 id="gift-card-products">Gift card products</h2>
+<p>Gift card products show the recipient form (email, name and message) when your Shopify settings allow it. Customers receive a gift card page with the balance and a QR code. See <a href="customer-accounts.html">Customer accounts, gift cards and the password page</a>.</p>
+<h2 id="pickup-availability">Pickup availability</h2>
+<p>The <strong>Pickup availability</strong> block shows whether a product can be collected from your locations. It needs local pickup to be set up in <strong>Settings &gt; Shipping and delivery</strong> in Shopify.</p>
+<h2 id="reviews-and-ratings">Reviews and ratings</h2>
+<p>Circadian shows star ratings from the standard <code>reviews.rating</code> and <code>reviews.rating_count</code> product metafields. Most review apps fill these. Without reviews, no stars appear. If your review app supports app blocks, add its block with <strong>Add block &gt; Apps</strong>.</p>
+<h2 id="recently-viewed">Recently viewed</h2>
+<p>The <strong>Recently viewed</strong> section shows the products a visitor looked at before. It stores only product handles in the visitor's browser. When your store shows Shopify's cookie banner and the visitor has not agreed to preferences cookies, nothing is stored and the section stays hidden.</p></article><nav class="pager" aria-label="Previous and next"><a class="prev" href="sections/utility.html"><small>Previous</small>Utility</a><a class="next" href="selling-plans.html"><small>Next</small>Selling plans</a></nav></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#blocks-you-can-use">Blocks you can use</a></li><li><a href="#media">Media</a></li><li><a href="#variants-and-swatches">Variants and swatches</a></li><li><a href="#inventory">Inventory</a></li><li><a href="#quick-add-and-quick-view">Quick add and quick view</a></li><li><a href="#sticky-add-to-cart-bar">Sticky add to cart bar</a></li><li><a href="#gift-card-products">Gift card products</a></li><li><a href="#pickup-availability">Pickup availability</a></li><li><a href="#reviews-and-ratings">Reviews and ratings</a></li><li><a href="#recently-viewed">Recently viewed</a></li></ul></aside></div>
+<footer class="foot"><div class="foot__in"><div><strong>Circadian</strong> 1.0.0<br><small>A Shopify theme organized around the time of day.</small></div>
+<div><a href="getting-started.html">Getting started</a><br><a href="faq-troubleshooting.html">FAQ</a><br><a href="changelog.html">Changelog</a></div>
+<div><a href="support.html">Support (reply within 2 business days)</a><br><small>Legal and contact details: see the <a href="support.html#imprint">imprint</a>.</small></div></div></footer>
+<script src="assets/search-index.js"></script><script src="assets/site.js"></script></body></html>

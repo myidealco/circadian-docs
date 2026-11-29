@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-base="">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cart and checkout · Circadian documentation</title>
+<meta name="description" content="Cart type In Theme settings Cart , choose Drawer or Page . - Drawer opens a slide-out cart when a customer adds a product. The cart page is still available">
+<meta name="theme-color" content="#1E3B2F"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="assets/site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top__in"><a class="brand" href="index.html">Circadian<span>.</span></a>
+<div class="search" role="search"><label for="q" style="position:absolute;left:-999px">Search documentation</label><input id="q" type="search" data-hint="Search the documentation" autocomplete="off" aria-controls="results"><div id="results" class="results" aria-live="polite"></div></div>
+<nav aria-label="Main"><a href="getting-started.html">Guides</a><a href="sections/index.html">Sections</a><a href="faq-troubleshooting.html">FAQ</a><a href="support.html">Support</a></nav>
+<button class="menu-btn" aria-expanded="false" aria-controls="sidenav" type="button">Menu</button></div></header>
+<div class="layout"><nav class="side" id="sidenav" aria-label="Guides"><div class="sidefilter"><label class="visually" for="sidefilter" style="position:absolute;left:-999px">Filter guides</label><input id="sidefilter" type="search" data-hint="Filter guides" autocomplete="off"></div><p class="nomatch">No guides match.</p><h2>Start here</h2><ul><li><a href="overview.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="daypart-tagging.html">Daypart tagging</a></li><li><a href="presets.html">Presets</a></li></ul><h2>Set up your store</h2><ul><li><a href="theme-settings.html">Theme settings</a></li><li><a href="navigation.html">Navigation, header and footer</a></li><li><a href="page-templates.html">Page templates</a></li><li><a href="sections/index.html">Section reference</a><ul><li><a href="sections/structure.html">Header, footer and cart</a></li><li><a href="sections/home.html">Banners and storytelling</a></li><li><a href="sections/shop.html">Products and collections</a></li><li><a href="sections/content.html">Content and information</a></li><li><a href="sections/dayparts.html">Daypart sections</a></li><li><a href="sections/pages.html">Page sections</a></li><li><a href="sections/utility.html">Utility</a></li></ul></li><li><a href="products.html">Products and variants</a></li><li><a href="selling-plans.html">Selling plans</a></li><li><a href="filters.html">Collections, search and filters</a></li><li><a href="cart-and-checkout.html" aria-current="page">Cart and checkout</a></li><li><a href="customer-accounts.html">Accounts, gift cards, password page</a></li><li><a href="translations.html">Translations</a></li></ul><h2>Reference</h2><ul><li><a href="accessibility-and-performance.html">Accessibility and speed</a></li><li><a href="faq-troubleshooting.html">FAQ and troubleshooting</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="support.html">Support</a></li></ul></nav>
+<main id="main"><article><h1 id="cart-and-checkout">Cart and checkout</h1>
+<h2 id="cart-type">Cart type</h2>
+<p>In <strong>Theme settings &gt; Cart</strong>, choose <strong>Drawer</strong> or <strong>Page</strong>.</p>
+<ul>
+<li><strong>Drawer</strong> opens a slide-out cart when a customer adds a product. The cart page is still available at <code>/cart</code>, and it is used when a customer's browser has JavaScript turned off.</li>
+<li><strong>Page</strong> sends customers to the cart page.</li>
+</ul>
+<h2 id="what-the-cart-shows">What the cart shows</h2>
+<ul>
+<li>Each item with its image, options, selling plan name, quantity and line price.</li>
+<li>Automatic discounts that apply to a line, with the amount.</li>
+<li>The subtotal. The currency code is always shown in the subtotal.</li>
+<li>An optional <strong>order note</strong>.</li>
+<li>A note about taxes and shipping. It links to your shipping policy when you have one.</li>
+</ul>
+<h2 id="group-cart-by-daypart">Group cart by daypart</h2>
+<p>When on, items are grouped as a daily routine (morning, midday, evening, night, anytime) using the products' <a href="daypart-tagging.html">daypart tags</a>. Untagged items are listed under <strong>Anytime</strong>. Turn it off to show a plain list.</p>
+<h2 id="free-shipping-bar">Free shipping bar</h2>
+<p>The bar shows how much more a customer needs to spend to reach free shipping.</p>
+<ol>
+<li>Enter an amount in <strong>Theme settings &gt; Cart &gt; Free shipping threshold</strong>, in your store currency.</li>
+<li><strong>It must match your real free shipping rate</strong> in <strong>Settings &gt; Shipping and delivery</strong>. The theme cannot read your shipping rates. A bar that promises something checkout does not give creates complaints and can break consumer rules.</li>
+</ol>
+<p>The bar is hidden when the field is empty, and when a customer shops in a different currency than your store currency. In both cases nothing is shown.</p>
+<h2 id="product-suggestions">Product suggestions</h2>
+<p>In <strong>Cart drawer &gt; Collection</strong>, choose a collection. The drawer shows up to three of its products that are not yet in the cart. Leave it empty to hide suggestions.</p>
+<h2 id="empty-cart">Empty cart</h2>
+<p>When the cart drawer is empty, it can show links to Morning, Midday, Evening and Night. Turn this off with <strong>Cart drawer &gt; Show daypart links</strong>.</p>
+<h2 id="checkout">Checkout</h2>
+<p>Checkout is controlled by Shopify. Customize its colors, logo and fonts in <strong>Settings &gt; Checkout</strong> in the Shopify admin. Circadian does not change the checkout page.</p>
+<p>Accelerated checkout buttons (Shop Pay, Apple Pay, Google Pay and others) appear on the product page and in the cart when enabled in your payment settings. On the product page you can hide them with <strong>Show dynamic checkout buttons</strong>.</p>
+<h2 id="taxes-and-shipping-notes">Taxes and shipping notes</h2>
+<p>On product pages, <strong>Show tax and shipping note</strong> shows a short line about taxes and shipping under the price. Whether taxes are included depends on your tax settings in Shopify.</p></article><nav class="pager" aria-label="Previous and next"><a class="prev" href="filters.html"><small>Previous</small>Collections, search and filters</a><a class="next" href="customer-accounts.html"><small>Next</small>Accounts, gift cards, password page</a></nav></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#cart-type">Cart type</a></li><li><a href="#what-the-cart-shows">What the cart shows</a></li><li><a href="#group-cart-by-daypart">Group cart by daypart</a></li><li><a href="#free-shipping-bar">Free shipping bar</a></li><li><a href="#product-suggestions">Product suggestions</a></li><li><a href="#empty-cart">Empty cart</a></li><li><a href="#checkout">Checkout</a></li><li><a href="#taxes-and-shipping-notes">Taxes and shipping notes</a></li></ul></aside></div>
+<footer class="foot"><div class="foot__in"><div><strong>Circadian</strong> 1.0.0<br><small>A Shopify theme organized around the time of day.</small></div>
+<div><a href="getting-started.html">Getting started</a><br><a href="faq-troubleshooting.html">FAQ</a><br><a href="changelog.html">Changelog</a></div>
+<div><a href="support.html">Support (reply within 2 business days)</a><br><small>Legal and contact details: see the <a href="support.html#imprint">imprint</a>.</small></div></div></footer>
+<script src="assets/search-index.js"></script><script src="assets/site.js"></script></body></html>

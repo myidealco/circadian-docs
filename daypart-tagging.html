@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-base="">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daypart tagging · Circadian documentation</title>
+<meta name="description" content="Dayparts let customers shop by the moment a product is used. They are the signature feature of Circadian, and they run on ordinary Shopify product tags. No">
+<meta name="theme-color" content="#1E3B2F"><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="assets/site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top__in"><a class="brand" href="index.html">Circadian<span>.</span></a>
+<div class="search" role="search"><label for="q" style="position:absolute;left:-999px">Search documentation</label><input id="q" type="search" data-hint="Search the documentation" autocomplete="off" aria-controls="results"><div id="results" class="results" aria-live="polite"></div></div>
+<nav aria-label="Main"><a href="getting-started.html">Guides</a><a href="sections/index.html">Sections</a><a href="faq-troubleshooting.html">FAQ</a><a href="support.html">Support</a></nav>
+<button class="menu-btn" aria-expanded="false" aria-controls="sidenav" type="button">Menu</button></div></header>
+<div class="layout"><nav class="side" id="sidenav" aria-label="Guides"><div class="sidefilter"><label class="visually" for="sidefilter" style="position:absolute;left:-999px">Filter guides</label><input id="sidefilter" type="search" data-hint="Filter guides" autocomplete="off"></div><p class="nomatch">No guides match.</p><h2>Start here</h2><ul><li><a href="overview.html">Overview</a></li><li><a href="getting-started.html">Getting started</a></li><li><a href="daypart-tagging.html" aria-current="page">Daypart tagging</a></li><li><a href="presets.html">Presets</a></li></ul><h2>Set up your store</h2><ul><li><a href="theme-settings.html">Theme settings</a></li><li><a href="navigation.html">Navigation, header and footer</a></li><li><a href="page-templates.html">Page templates</a></li><li><a href="sections/index.html">Section reference</a><ul><li><a href="sections/structure.html">Header, footer and cart</a></li><li><a href="sections/home.html">Banners and storytelling</a></li><li><a href="sections/shop.html">Products and collections</a></li><li><a href="sections/content.html">Content and information</a></li><li><a href="sections/dayparts.html">Daypart sections</a></li><li><a href="sections/pages.html">Page sections</a></li><li><a href="sections/utility.html">Utility</a></li></ul></li><li><a href="products.html">Products and variants</a></li><li><a href="selling-plans.html">Selling plans</a></li><li><a href="filters.html">Collections, search and filters</a></li><li><a href="cart-and-checkout.html">Cart and checkout</a></li><li><a href="customer-accounts.html">Accounts, gift cards, password page</a></li><li><a href="translations.html">Translations</a></li></ul><h2>Reference</h2><ul><li><a href="accessibility-and-performance.html">Accessibility and speed</a></li><li><a href="faq-troubleshooting.html">FAQ and troubleshooting</a></li><li><a href="changelog.html">Changelog</a></li><li><a href="support.html">Support</a></li></ul></nav>
+<main id="main"><article><h1 id="daypart-tagging">Daypart tagging</h1>
+<p>Dayparts let customers shop by the moment a product is used. They are the signature feature of Circadian, and they run on ordinary Shopify product tags. No app is needed.</p>
+<h2 id="how-it-works">How it works</h2>
+<p>The theme has five dayparts:</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Daypart</th>
+<th>Tag</th>
+<th>Default hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Morning</td>
+<td><code>daypart:morning</code></td>
+<td>5:00 to 10:59</td>
+</tr>
+<tr>
+<td>Midday</td>
+<td><code>daypart:midday</code></td>
+<td>11:00 to 16:59</td>
+</tr>
+<tr>
+<td>Evening</td>
+<td><code>daypart:evening</code></td>
+<td>17:00 to 20:59</td>
+</tr>
+<tr>
+<td>Night</td>
+<td><code>daypart:night</code></td>
+<td>21:00 to 4:59</td>
+</tr>
+<tr>
+<td>Anytime</td>
+<td><code>daypart:anytime</code></td>
+<td>Not tied to an hour</td>
+</tr>
+</tbody>
+</table></div>
+<p>A product can have several dayparts. For example, a product used morning and evening has two tags: <code>daypart:morning</code> and <code>daypart:evening</code>.</p>
+<h2 id="step-by-step">Step by step</h2>
+<ol>
+<li>In your Shopify admin, open <strong>Products</strong> and select a product.</li>
+<li>In the <strong>Tags</strong> field, add one or more of the tags in the table above.</li>
+<li>Save. The theme picks up the tag right away.</li>
+</ol>
+<p>To tag many products at once, select them in the product list, choose <strong>Add tags</strong> from the <strong>More actions</strong> menu and enter the tag. You can also include a <code>Tags</code> column when you import products by CSV. A sample file is in the demo content package.</p>
+<h3 id="rules-for-tags">Rules for tags</h3>
+<ul>
+<li>Tags are not case sensitive. <code>Daypart:Morning</code> works too.</li>
+<li>Spaces after the prefix are ignored.</li>
+<li>Use the five names exactly: morning, midday, evening, night, anytime. Other words after the prefix are ignored.</li>
+<li>Products without a daypart tag still work everywhere. In the by-daypart view they are listed under <strong>Anytime</strong>.</li>
+</ul>
+<h2 id="where-dayparts-appear">Where dayparts appear</h2>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>What the customer sees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Product card</td>
+<td>A thin day strip under the image with the product's dayparts filled in. Choose the <strong>Day strip</strong> card style in <strong>Theme settings &gt; Product cards</strong>.</td>
+</tr>
+<tr>
+<td>Product page</td>
+<td>The <strong>Daypart routine</strong> block shows when the product is used. Add it from the product page's block list.</td>
+</tr>
+<tr>
+<td>Collection page</td>
+<td>A <strong>By daypart</strong> view that groups products under Morning, Midday, Evening, Night and Anytime. Shoppers can switch views with the view switch, or you can link to <code>/collections/all?view=daypart</code>.</td>
+</tr>
+<tr>
+<td>Header</td>
+<td>The <strong>daypart rail</strong>, a slim bar that highlights the current time of day and links to each group.</td>
+</tr>
+<tr>
+<td>Home page</td>
+<td><strong>Daypart chapters</strong>, <strong>Daypart tabs</strong> and <strong>Daypart plan</strong> sections.</td>
+</tr>
+<tr>
+<td>Cart</td>
+<td>Items grouped as a daily routine when <strong>Group cart by daypart</strong> is on.</td>
+</tr>
+<tr>
+<td>Hero</td>
+<td>An optional greeting: Good morning, Good afternoon, Good evening or Good night.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-current-time-of-day">The current time of day</h2>
+<p>The theme reads the visitor's own device clock in their browser to decide which daypart is "now". It highlights the current daypart and can open the matching tab first. Nothing is sent to your store or stored. If JavaScript is off, the highlights are simply not shown and everything else keeps working.</p>
+<p>You can change the hours in <strong>Theme settings &gt; Dayparts</strong>. Each setting is the hour a daypart starts, from 0 to 23.</p>
+<h2 id="rename-the-dayparts">Rename the dayparts</h2>
+<p>You can show different names without changing your tags. In <strong>Theme settings &gt; Dayparts</strong>, change the five label fields, for example <em>Dawn</em>, <em>Day</em>, <em>Dusk</em>, <em>Night</em>, <em>Always</em>. Tags stay as they are.</p>
+<h2 id="change-the-tag-prefix">Change the tag prefix</h2>
+<p>If you already use a different tag pattern, change <strong>Tag prefix</strong> in <strong>Theme settings &gt; Dayparts</strong>. For example, with the prefix <code>time-</code> the tag <code>time-morning</code> sets the morning daypart. Keep the same prefix for every product.</p>
+<h2 id="colors">Colors</h2>
+<p>Each daypart has a color in <strong>Theme settings &gt; Colors &gt; Daypart colors</strong>. The colors are always shown together with a text label, so the meaning does not depend on color alone.</p>
+<h2 id="turn-dayparts-off">Turn dayparts off</h2>
+<p>Clear <strong>Theme settings &gt; Dayparts &gt; Enable dayparts</strong>. Then remove the daypart sections and the <strong>Daypart routine</strong> block from your templates, and turn off <strong>Show daypart rail</strong> in the header settings.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<ul>
+<li><em>The day strip does not show.</em> Check that the card style is <strong>Day strip</strong> and that the product has a tag that starts with the prefix.</li>
+<li><em>A daypart tab is empty.</em> Tabs show products from the chosen collection that carry that tag, plus products tagged <strong>Anytime</strong>.</li>
+<li><em>The cart is not grouped.</em> Turn on <strong>Group cart by daypart</strong> and make sure the products in the cart are tagged.</li>
+</ul></article><nav class="pager" aria-label="Previous and next"><a class="prev" href="getting-started.html"><small>Previous</small>Getting started</a><a class="next" href="presets.html"><small>Next</small>Presets</a></nav></main><aside class="toc" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#how-it-works">How it works</a></li><li><a href="#step-by-step">Step by step</a></li><li><a href="#where-dayparts-appear">Where dayparts appear</a></li><li><a href="#the-current-time-of-day">The current time of day</a></li><li><a href="#rename-the-dayparts">Rename the dayparts</a></li><li><a href="#change-the-tag-prefix">Change the tag prefix</a></li><li><a href="#colors">Colors</a></li><li><a href="#turn-dayparts-off">Turn dayparts off</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ul></aside></div>
+<footer class="foot"><div class="foot__in"><div><strong>Circadian</strong> 1.0.0<br><small>A Shopify theme organized around the time of day.</small></div>
+<div><a href="getting-started.html">Getting started</a><br><a href="faq-troubleshooting.html">FAQ</a><br><a href="changelog.html">Changelog</a></div>
+<div><a href="support.html">Support (reply within 2 business days)</a><br><small>Legal and contact details: see the <a href="support.html#imprint">imprint</a>.</small></div></div></footer>
+<script src="assets/search-index.js"></script><script src="assets/site.js"></script></body></html>
